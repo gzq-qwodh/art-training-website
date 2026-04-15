@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="联系【您的公司名称】- 中老年艺术培训报名咨询">
+    <title>联系我们 - 【您的公司名称】</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         导航栏
+         ============================================ -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🎨</span>
+                <span>【您的公司名称】</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">首页</a>
+                <a href="courses.html">课程介绍</a>
+                <a href="activities.html">活动风采</a>
+                <a href="contact.html" class="active">联系我们</a>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ============================================
+         页面头部
+         ============================================ -->
+    <section class="page-header">
+        <div class="container">
+            <h1>联系我们</h1>
+            <p>期待与您相遇，开启艺术之旅</p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         联系方式与表单
+         ============================================ -->
+    <section class="section contact-section">
+        <div class="container">
+            
+            <div class="contact-wrapper">
+                
+                <!-- 咨询表单 -->
+                <div class="contact-form-wrapper">
+                    <div class="contact-form">
+                        <h3>📝 在线咨询 / 预约报名</h3>
+                        <p style="color: var(--text-medium); margin-bottom: 25px; font-size: var(--font-size-sm);">
+                            请填写以下信息，我们会尽快与您联系
+                        </p>
+                        
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">您的姓名 *</label>
+                                <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">联系电话 *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="请输入您的电话号码" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="age">年龄</label>
+                                <input type="text" id="age" name="age" placeholder="请输入您的年龄（选填）">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="course">意向课程</label>
+                                <select id="course" name="course">
+                                    <option value="">请选择您感兴趣的课程</option>
+                                    <option value="dance">舞蹈课程</option>
+                                    <option value="vocal">声乐课程</option>
+                                    <option value="runway">走秀课程</option>
+                                    <option value="multiple">多门课程</option>
+                                    <option value="undecided">暂未确定</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">留言内容</label>
+                                <textarea id="message" name="message" placeholder="请输入您想咨询的内容或留言（选填）"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="form-btn">提交咨询</button>
+                        </form>
+                        
+                        <!-- 提交成功提示（默认隐藏） -->
+                        <div id="successMessage" style="display: none; margin-top: 20px; padding: 20px; background: var(--secondary-light); border-radius: 10px; text-align: center;">
+                            <p style="color: var(--secondary-dark); font-size: var(--font-size-base);">
+                                ✅ 感谢您的咨询！<br>
+                                我们的工作人员将在1-2个工作日内与您联系。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 联系方式 -->
+                <div class="contact-info-wrapper">
+                    <h3>📋 联系方式</h3>
+                    
+                    <div class="contact-details">
+                        
+                        <!-- 电话 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">📞</div>
+                            <div class="contact-detail-text">
+                                <h4>联系电话</h4>
+                                <!-- 🔔 请在这里修改联系电话 -->
+                                <p>【您的固定电话】</p>
+                                <!-- 🔔 如有多余电话可添加 -->
+                                <p>【您的手机号码】</p>
+                            </div>
+                        </div>
+                        
+                        <!-- 微信 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">💬</div>
+                            <div class="contact-detail-text">
+                                <h4>微信咨询</h4>
+                                <!-- 🔔 请在这里修改微信号 -->
+                                <p>【您的微信号】</p>
+                                <!-- 🔔 如有微信公众号可添加 -->
+                                <p>公众号：【公众号名称】</p>
+                            </div>
+                        </div>
+                        
+                        <!-- 地址 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">📍</div>
+                            <div class="contact-detail-text">
+                                <h4>机构地址</h4>
+                                <!-- 🔔 请在这里修改详细地址 -->
+                                <p>【省/市/区】</p>
+                                <p>【详细街道门牌号】</p>
+                            </div>
+                        </div>
+                        
+                        <!-- 营业时间 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">⏰</div>
+                            <div class="contact-detail-text">
+                                <h4>营业时间</h4>
+                                <!-- 🔔 请在这里修改营业时间 -->
+                                <p>周一至周五：上午 9:00 - 下午 18:00</p>
+                                <p>周六至周日：上午 9:00 - 下午 17:00</p>
+                                <p style="color: var(--primary-color); margin-top: 5px;">（法定节假日除外）</p>
+                            </div>
+                        </div>
+                        
+                        <!-- 邮箱 -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">📧</div>
+                            <div class="contact-detail-text">
+                                <h4>电子邮箱</h4>
+                                <!-- 🔔 请在这里修改邮箱 -->
+                                <p>【您的邮箱地址】</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <!-- 地图占位 -->
+                    <!-- 🔔 如需添加实际地图，可以使用以下方式： -->
+                    <!-- 1. 使用百度地图/高德地图开放平台的嵌入代码 -->
+                    <!-- 2. 或上传一张地图截图 -->
+                    <div class="map-placeholder">
+                        <span>📍 地图展示区域<br>可嵌入百度地图/高德地图</span>
+                    </div>
+                    
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- ============================================
+         常见问题
+         ============================================ -->
+    <section class="section" style="background: var(--bg-white);">
+        <div class="container">
+            <h2 class="section-title">常见问题</h2>
+            <p class="section-subtitle">您可能想了解的问题</p>
+            
+            <div class="about-content" style="max-width: 900px; margin: 0 auto;">
+                <div class="about-text">
+                    <!-- 🔔 请在这里修改或添加常见问题 -->
+                    
+                    <p><strong>❓ Q: 没有舞蹈/歌唱基础可以报名吗？</strong></p>
+                    <p><strong>✅ A:</strong> 当然可以！我们专门开设了零基础入门班，教师会根据每位学员的实际情况进行教学，确保每位学员都能跟得上学习进度。</p>
+                    <br>
+                    
+                    <p><strong>❓ Q: 报名后可以试听吗？</strong></p>
+                    <p><strong>✅ A:</strong> 可以的。我们提供免费试听服务，您可以先体验一节课，觉得合适再正式报名缴费。</p>
+                    <br>
+                    
+                    <p><strong>❓ Q: 学费是怎么收取的？</strong></p>
+                    <p><strong>✅ A:</strong> 我们按课程类别收费，具体费用请来电咨询。收费透明公开，一次性缴清，无任何隐形消费。</p>
+                    <br>
+                    
+                    <p><strong>❓ Q: 需要自带服装和道具吗？</strong></p>
+                    <p><strong>✅ A:</strong> 入门阶段我们提供公共服装和道具。如需个人专属装备，老师会给出专业建议，学员可自行购买。</p>
+                    <br>
+                    
+                    <p><strong>❓ Q: 报名后有事可以请假吗？</strong></p>
+                    <p><strong>✅ A:</strong> 可以的。如有特殊情况无法上课，请提前请假，我们可以安排补课或旁听其他班级课程。</p>
+                    <br>
+                    
+                    <!-- 🔔 如需添加更多问题，请继续添加 -->
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         页脚
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>【您的公司名称】</h3>
+                    <p>专注中老年艺术教育，让艺术丰富生活，让舞蹈点亮人生。</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="courses.html">课程介绍</a></li>
+                        <li><a href="activities.html">活动风采</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>课程分类</h4>
+                    <ul>
+                        <li><a href="courses.html#dance">舞蹈课程</a></li>
+                        <li><a href="courses.html#vocal">声乐课程</a></li>
+                        <li><a href="courses.html#runway">走秀课程</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>联系方式</h4>
+                    <!-- 🔔 请在这里修改联系方式 -->
+                    <p>📞 【联系电话】</p>
+                    <p>📧 【电子邮箱】</p>
+                    <p>📍 【详细地址】</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 【您的公司名称】 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         JavaScript 脚本
+         ============================================ -->
+    <script>
+        // 移动端菜单切换
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        
+        menuToggle.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+        });
+        
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+        
+        // 表单提交处理
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 🔔 这里可以替换为您实际的表单处理逻辑
+            // 例如：发送到后端API、发送到邮箱服务等
+            
+            // 模拟表单提交成功
+            // 获取表单数据
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                age: document.getElementById('age').value,
+                course: document.getElementById('course').value,
+                message: document.getElementById('message').value
+            };
+            
+            // 在控制台打印表单数据（开发调试用）
+            console.log('表单提交数据：', formData);
+            
+            // 显示成功消息
+            contactForm.style.display = 'none';
+            successMessage.style.display = 'block';
+            
+            /* 
+               ========== 实际部署时，请替换以下内容 ==========
+               
+               方式一：使用第三方表单服务（如表单精灵、腾讯云表单等）
+               将表单数据通过 AJAX 发送到第三方服务
+               
+               方式二：使用邮件服务（如 EmailJS、Mailgun 等）
+               配置后可直接发送邮件到您的邮箱
+               
+               方式三：自己搭建后端
+               创建后端 API 接收表单数据并处理
+               
+               示例代码（使用 Fetch API 发送POST请求）：
+               
+               fetch('https://your-api-endpoint.com/submit', {
+                   method: 'POST',
+                   headers: {
+                       'Content-Type': 'application/json',
+                   },
+                   body: JSON.stringify(formData),
+               })
+               .then(response => response.json())
+               .then(data => {
+                   contactForm.style.display = 'none';
+                   successMessage.style.display = 'block';
+               })
+               .catch(error => {
+                   alert('提交失败，请稍后重试或直接拨打电话联系我们');
+               });
+               
+               ========== 表单处理代码结束 ==========
+            */
+        });
+        
+        // 表单验证（实时验证）
+        const phoneInput = document.getElementById('phone');
+        phoneInput.addEventListener('input', function() {
+            // 限制只能输入数字
+            this.value = this.value.replace(/\D/g, '');
+        });
+    </script>
+</body>
+</html>
